@@ -6,12 +6,7 @@ El formato sigue [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/) y e
 
 ## [Sin publicar]
 
-### Por hacer antes de publicar la v1.0.0
-
-- Push de la rama `chore/cierre-v1`, pull request y merge a `main`.
-- Tag anotado `v1.0.0` y primera release en GitHub.
-
-## [1.0.0] - pendiente de publicar
+## [1.0.0] - 2026-12-16
 
 Primera versión cerrada y etiquetada del portafolio. El objetivo de esta versión no fue agregar funciones, sino dejar una base limpia y honesta sobre la que construir la v2.
 
