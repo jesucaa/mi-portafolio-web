@@ -36,11 +36,8 @@ body {
 .contenedor {
     /*toma estos pixeles como máximo y solamente si hay ese espacio disponible, si no toma el 100% que tiene por default cualquier div*/
     max-width: 150rem;
-    /* centrar el contenedor - En lugar de poner las cuatro propiedades, podemos poner margin: 0 auto; */
-    margin-top: 0;
-    margin-right: auto;
-    margin-bottom: 0;
-    margin-left: auto;
+    /* centrar el contenedor */
+    margin: 0 auto;
 }
 
 .boton {
@@ -79,7 +76,7 @@ h1 {
 
 h2 {
     margin: 0;
-    margin-bottom: 3rem;
+    margin-bottom: 1rem;
     font-size: 2.8rem;
     font-weight: 700;
 }
@@ -125,13 +122,6 @@ h3 {
     font-size: 2rem;
     font-weight: 700;
     padding: 1rem;
-}
-
-.navegacion-principal img {
-    display: block;
-    text-align: center;
-    height: 3.5rem;
-    width: 3.5rem;
 }
 
 .navegacion-principal a:hover {
@@ -189,10 +179,15 @@ h3 {
     border-radius: 100%;
 }
 
-.contenido-hero h2,
+.contenido-hero h1,
 .contenido-hero p
 {
     color: var(--blanco);
+}
+
+.contenido-hero h1 {
+    font-size: 2.8rem;
+    margin: 0 0 3rem;
 }
 
 .contenido-hero span {
@@ -224,44 +219,16 @@ h3 {
     width: 350px;
 }
 
-.contenido-hero .ubicacion {
-    display: flex;
-    align-items: flex-end;
-}
-
 /* Contenido Principal */
-.servicio,
-.proyecto {
-    margin-bottom: 5rem;
-}
 .servicio {
+    margin-bottom: 5rem;
     display: flex;
     flex-direction: column;
     align-items: center;
     text-align: center;
 }
 
-.proyecto {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    text-align: center;
-}
-
-.sombra-proyecto {
-    border-radius: 1rem;
-    box-shadow: 3px 5px 12px 0px rgba(112, 112, 112, 0.40); /* derecha, abajo, desenfoque, sombra semitransparente */
-}
-
-.proyecto a {
-    display: inline-block;
-    margin-bottom: 2rem;
-    text-decoration: none;
-    width: 6.5rem;
-}
-
-.servicio p,
-.proyecto p {
+.servicio p {
     line-height: 2;
     text-align: center;
 }
@@ -276,21 +243,16 @@ h3 {
     align-items: center;
 }
 
-.project-ss {
-    max-width: 100%;
-    height: auto;
-    border-top-left-radius: 1rem;
-    border-top-right-radius: 1rem;
+.proyectos-vacio {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    padding-bottom: 2rem;
 }
 
-.contenido-proyecto {
-    padding: 2rem;
-    padding-bottom: 1rem;
-}
-
-.proyecto .iconos img {
-    width: 4rem;
-    height: auto;
+.proyectos-vacio p {
+    line-height: 2;
 }
 
 /* Footer */
@@ -299,20 +261,11 @@ h3 {
 }
 
 @media (min-width: 720px) {
-
     /* Servicios */
     .servicios {
         display: grid;
         grid-template-columns: repeat(2, 1fr);
     }
-
-    /* Proyectos */
-    .proyectos {
-        display: grid;
-        grid-template-columns: repeat(2, 1fr);
-        column-gap: 3rem;
-        row-gap: 2rem;
-    } 
 }
 
 @media (min-width: 900px) {
@@ -325,14 +278,6 @@ h3 {
     .descripcion {
         text-align: center;
         width: 480px;
-    }
-
-    /* Proyectos */
-    .proyectos {
-        display: grid;
-        grid-template-columns: repeat(3, 1fr);
-        column-gap: 3rem;
-        row-gap: 2rem;
     }
 
     .servicio-web {
