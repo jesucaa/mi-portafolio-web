@@ -46,7 +46,7 @@ Luego abre `http://localhost:8000` en tu navegador. También puedes abrir `index
 
 Este proyecto usa [versionado semántico](https://semver.org/lang/es/): cada versión publicada lleva un tag anotado y su release en GitHub. Los cambios de cada versión están en el [CHANGELOG](CHANGELOG.md).
 
-## Lo que sigue
+## Objetivo
 
 - **v2**: reconstruir los estilos con Sass y Gulp, aplicando lo aprendido en mi curso de desarrollo web.
 - Agregar proyectos de alto impacto a la sección de Proyectos conforme los termine.
